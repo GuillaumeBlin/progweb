@@ -3,7 +3,7 @@
 **Durée : 1 h 30 — Note : /20 — code completion pré-configurée autorisée**
 
 > [!CAUTION]
->  Vous pouvez utiliser la completion intelligente proposée dans VS Code mais **tout chat ou utilisation d'une autre IA sont FORTEMENT interdits** (cela inclut `Explain`, `Review`). **Il n'est pas autorisé également de modifier l'éditeur ou de lancer des commandes vscode**. Vous avez le droit d'utiliser l'explorer de fichiers et le deboggage disponibles dans la barre de statut à côté de **Exam Guard**. Votre activité sera surveillée et toute entorse aux conditions précédentes sera sévèrement punie :skull:.
+>  En premier lieu, vous devez lancer `npm install` dans le répertoire.
 
 > [!TIP]
 > Pour pouvoir debugger votre code, vous pouvez lancer les services `mongodb` et `redis` en local via `docker compose -f compose.dev.yaml up` et votre code dans un `Javascript Debug Terminal` via la commande `npm run start`.
