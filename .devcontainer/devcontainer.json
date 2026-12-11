@@ -30,7 +30,7 @@
 
 	// Use 'postCreateCommand' to run commands after the container is created.
 	
-	 "postCreateCommand": "for i in `seq 4 8`; do cd td$i && npm install && cd ..; done"
+	 "postCreateCommand": "for i in `seq 4 8`; do cd td$i && npm install && cd ..; done; cd tpnoteleplusfoireuxdumonde && npm install && cd ..;"
 
 	// Uncomment to connect as root instead. More info: https://aka.ms/dev-containers-non-root.
 	// "remoteUser": "root"
