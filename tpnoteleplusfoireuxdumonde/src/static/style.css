@@ -1,0 +1,66 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: #f3f6fb;
+    color: #182b43;
+    margin: 0
+}
+
+.app {
+    max-width: 780px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px #142d4615
+}
+
+h1 {
+    margin-top: 0
+}
+
+form,
+.login,
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .7rem;
+    margin: 1rem 0
+}
+
+input,
+select,
+button {
+    padding: .7rem;
+    border: 1px solid #b8c8da;
+    border-radius: 6px
+}
+
+button {
+    background: #1e5fa5;
+    color: white;
+    cursor: pointer
+}
+
+ul {
+    list-style: none;
+    padding: 0
+}
+
+li {
+    padding: 1rem;
+    border: 1px solid #e2e7ef;
+    margin: .5rem 0;
+    border-radius: 8px
+}
+
+#error {
+    color: #a31d27
+}
+
+small {
+    color: #64748b
+}

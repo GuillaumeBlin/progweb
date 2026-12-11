@@ -1,0 +1,27 @@
+{
+    "name": "todo-exam",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "start": "node --watch --watch-path=./src src/server.js",
+        "check": "node --test tests/public.test.js",
+        "test:private": "node --test tests/private.test.js"
+    },
+    "dependencies": {
+        "bcrypt": "^6.0.0",
+        "bcryptjs": "^3.0.3",
+        "express": "^5.2.1",
+        "jsonwebtoken": "^9.0.3",
+        "mongoose": "^9.10.1",
+        "morgan": "^1.12.1",
+        "redis": "^6.3.0"
+    },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.0",
+    "@types/morgan": "^1.9.0",
+    "@types/node": "^22.0.0"
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Mes tâches</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <main class="app">
+        <h1>Mes tâches</h1>
+        <p id="error" role="alert"></p>
+        <section class="login">
+            <h2>Connexion</h2>
+            <input id="username" aria-label="Identifiant" value="exam">
+            <input id="password" aria-label="Mot de passe" type="password" value="exam123">
+            <button id="login-btn">Se connecter</button>
+            <span id="login-status"></span>
+        </section>
+        <form id="task-form">
+            <input id="title" data-testid="task-title" placeholder="Nouvelle tâche" required>
+            <input id="description" placeholder="Description">
+            <select id="priority" data-testid="task-priority">
+                <option value="low">Basse</option>
+                <option value="medium" selected>Moyenne</option>
+                <option value="high">Haute</option>
+            </select>
+            <button type="submit" data-testid="add-task">Ajouter</button>
+        </form>
+        <div class="toolbar">
+            <label for="p-filter">Filtrer par priorité</label>
+            <select id="p-filter" data-testid="priority-filter">
+                <option value="">Toutes</option>
+                <option value="low">Basse</option>
+                <option value="medium">Moyenne</option>
+                <option value="high">Haute</option>
+            </select>
+        </div>
+        <ul id="task-list" data-testid="task-list"></ul>
+    </main>
+    <script type="module" src="/script.js"></script>
+</body>
+
+</html>

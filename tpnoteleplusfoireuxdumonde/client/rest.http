@@ -1,0 +1,62 @@
+@baseUrl = http://localhost:1236
+
+### Default URL
+GET {{baseUrl}}
+
+### Default API URL
+GET {{baseUrl}}/api/tasks
+
+### get tasks by priority
+GET {{baseUrl}}/api/tasks?priority=high
+
+### add a task without auth
+
+POST {{baseUrl}}/api/tasks
+Content-Type: application/json  
+
+{
+  "title": "Funny task",
+  "description": "Make a joke about a task"
+} 
+
+### add another task without auth
+POST {{baseUrl}}/api/tasks
+Content-Type: application/json  
+
+{
+  "title": "Boring task",
+  "description": "Clean a task"
+} 
+
+### register API URL
+POST {{baseUrl}}/api/auth/register
+Accept: application/json
+Content-Type: application/json
+Content-Length: 41
+
+{
+  "username": "exam",
+  "password": "exam123"
+}
+
+### login API URL
+# @name login
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "exam",
+  "password": "exam123"
+}
+
+### add a task with auth
+@authToken = {{login.response.body.$.data.token}}
+POST {{baseUrl}}/api/tasks
+Authorization: Bearer {{authToken}}
+Content-Type: application/json  
+
+{
+  "title": "Funny task over auth",
+  "description": "Make a sensitive joke about a task"
+} 
+
